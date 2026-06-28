@@ -1,0 +1,79 @@
+.msg_body{
+    height:100vh;
+    width:100vw;
+    background-image: url("msg_background.gif");
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+}
+.msg{
+    height:10rem;
+    width:18rem;
+    border-radius: 15px;
+    background-color:rgb(13, 49, 81);
+    color:#F8FAFC;
+}
+.msg_icon{
+  background-color: cyan;
+  border:none;
+  border-radius: 50%;
+}
+.main_body{
+    background-image:url("./background_img.gif");
+    background-size: cover;
+    color:#F8FAFC;
+    border:1rem solid white;
+    font-family:  "Google Sans", sans-serif;;
+    margin:0;
+    padding:0;
+    width:100vw;
+    height:100vh;
+    text-align: center;
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    display:none;
+}
+.head{
+    width:100%;
+    height:max-content;
+    padding:1rem;
+    font-size: 2rem;
+    font-weight: 800;
+}
+.list{
+    font-size: 1.5rem;
+    font-weight: 400;
+    width:100vw;
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+}
+.box{
+    width:100%;
+    display:flex;
+    justify-content: center;
+}
+.question{
+    padding:1.5rem;
+    font-weight: 600;
+    width:30rem;
+    border-radius: 10px;
+    border:#F8FAFC;
+
+}
+.btn{
+    padding:1.5rem;
+    font-size: 1.5rem;
+    background-color: #ffd700;
+    border-radius: 15px;
+    border:#E9ECEF;
+}
+.yes_btn{
+    padding-right: 1rem;
+}
+.footer{
+    padding:1.5rem;
+    font-size: 1.25rem;
+    color:black;
+}
